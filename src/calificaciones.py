@@ -19,3 +19,4 @@ def nota_cuatri(t1, t2, p):
         return teoria * 0.3 + practica * 0.7
     else:
         return 0
+#fedwvfdv
